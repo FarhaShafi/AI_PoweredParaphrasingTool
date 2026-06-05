@@ -1,0 +1,13 @@
+Enter text to paraphrase: Artificial intelligence is transforming industries by automating tasks and improving efficiency.
+[transformers] The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+--- Original Text ---
+Artificial intelligence is transforming industries by automating tasks and improving efficiency.
+
+--- Paraphrased Text ---
+Artificial intelligence is transforming industries by automating tasks and improving efficiency.
+
+--- Evaluation Metrics ---
+BLEU: 1.0
+ROUGE: {'rouge-1': {'r': 1.0, 'p': 1.0, 'f': 0.999999995}, 'rouge-2': {'r': 1.0, 'p': 1.0, 'f': 0.999999995}, 'rouge-l': {'r': 1.0, 'p': 1.0, 'f': 0.999999995}}
+Semantic Similarity: 1.000000238418579
